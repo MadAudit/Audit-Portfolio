@@ -7,8 +7,8 @@ I believe in the core purpose of blockchain: open, permissionless access to fina
 
 | Platform  | Contest            | Category              | Ranking | Report |
 |----------|--------------------|-----------------------|---------|:--------:|
-| Code4rena | Protocol Name      |  DeFi | Top XX  | Link   |
-| Sherlock  | Protocol Name      | Oracle / MEV          | Top XX  | Link   |
-| Immunefi  | Protocol Name      | Bug Bounty            | —       | Link   |
+| Cantina | Telcoin-Association     |  EVM Layer 1 Blockchain | Top 50 (47 / 688)  | Link   |
+| Code4rena  | Panoptic: Next Core      | DeFi        | Top XX  | Link   |
 
 
+## Bug Bounties
