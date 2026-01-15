@@ -5,10 +5,11 @@ I believe in the core purpose of blockchain: open, permissionless access to fina
 
 ## Contests
 
-| Platform  | Contest            | Category              | Ranking | Report |
-|----------|--------------------|-----------------------|:---------:|:--------:|
-| Code4rena  | Panoptic: Next Core      | DeFi        | Top XX  | Link   |
-| Cantina | Telcoin-Association     |  EVM Layer 1 Blockchain | Top 50 (47 / 688)  | Link   |
+| Platform   | Contest                | Category               | Ranking             | Report | Date     |
+|:-----------|:-----------------------|:-----------------------|:-------------------:|:------:|:--------:|  
+| Code4rena  | Panoptic: Next Core    | DeFi                   | Top XX              | Link   | Q4 2025  |
+| Cantina    | Telcoin-Association    | EVM Layer 1 Blockchain | Top 50 (47 / 688)   | Link   | Q2 2025  |
+
 
 
 
