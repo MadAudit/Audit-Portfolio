@@ -8,7 +8,8 @@ I believe in the core purpose of blockchain: open, permissionless access to fina
 
 | Platform | Contest | Category | Severity | Report | Date |
 |:---------|:---------|:---------|:--------:|:------:|:----:|
-| Immunefi | Base Azul | Layer 2 Infrastructure | Low | — | Q2 2026 |
+| HackenProof | RAIN USDR Smart Contract Audit Contest | Prediction Markets | 2 High | — | Q3 2026 |
+| Immunefi | Base Azul | Layer 2 Infrastructure | Low |  [Findings](https://immunefi-1.gitbook.io/immunefi-boosts/base) | Q2 2026 |
 | HackenProof | Overlayer SC DualDefense Audit | Stablecoin Infrastructure | Critical | — | Q1 2026 |
 | Code4rena | Panoptic: Next Core | DeFi Options Protocol | High | [Report](https://code4rena.com/reports/2025-12-panoptic-next-core) | Q1 2026 |
 | Cantina | [telcoin-network](https://cantina.xyz/code/26d5255b-6f68-46cf-be55-81dd565d9d16/overview/leaderboard) | Layer 1 Blockchain | High | — | Q3 2025 |
